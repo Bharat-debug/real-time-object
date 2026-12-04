@@ -256,17 +256,3 @@ System dependency
 - FFmpeg
 
 ---
-
-# 👨‍💻 Author
-
-**Todor Gojkovic**
-
-GitHub
-
-https://github.com/todorgojkovic
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
